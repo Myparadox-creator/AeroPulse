@@ -246,10 +246,13 @@ aeropulse-ai/
 │   │   └── supabaseService.ts   # Auth, profile sync, impact logs & Sybil-safe voting
 │   ├── types/index.ts          # Domain TypeScript interfaces
 │   ├── utils/security.ts       # XSS input sanitizer & 3/hr sliding-window rate limiter
+│   ├── test/setup.ts           # Vitest DOM setup & isolated environment stubs
+│   ├── __tests__/              # Unit, service, security & UI integration tests (Vitest)
 │   └── App.tsx                 # Root view switcher & stateful orchestration
 ├── supabase/schema.sql         # Full Postgres schema, RLS policies, triggers & pgcrypto
 ├── LICENSE                     # MIT License
 ├── SECURITY.md                 # Security controls & responsible vulnerability disclosure
+├── vitest.config.ts            # Vitest & jsdom test configuration
 ├── vercel.json                 # Vite SPA rewrite rules for Vercel deployment
 ├── .env.example                # Environment variable template
 └── package.json                # React 18, Lucide React, Supabase JS, Tailwind, Vite 6
@@ -279,6 +282,8 @@ Open `http://localhost:5173` in your browser. Available npm scripts:
 - `npm run dev` — Start local Vite dev server
 - `npm run build` — Run TypeScript typecheck (`tsc`) and build production bundle (`dist/`)
 - `npm run preview` — Preview the production build locally
+- `npm test` — Run the Vitest unit and component test suite (`vitest run`)
+- `npm run test:watch` — Run Vitest in interactive watch mode
 
 ### 2. Connect Live Supabase PostgreSQL & Google Gemini (Optional)
 
