@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Hero -->
-<img src="./docs/banner.svg" alt="AeroPulse AI — Urban Winter Smog & Community Clean Air Resilience Platform" width="100%" />
+<img src="docs/banner.png" alt="AeroPulse AI — Urban Winter Smog & Community Clean Air Resilience Platform" width="100%" />
 
 <p align="center">
   <strong>Real-Time Boundary Layer Telemetry • Adaptive GenAI Routines • Corsi-Rosenthal IAQ Engineering • Sybil-Hardened Community Watch</strong>
