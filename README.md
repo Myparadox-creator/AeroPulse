@@ -17,6 +17,9 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=22d3ee" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Supabase-Postgres_RLS-0f172a?style=for-the-badge&logo=supabase&logoColor=10b981" alt="Supabase RLS" />
   <img src="https://img.shields.io/badge/Gemini-1.5_Flash-0f172a?style=for-the-badge&logo=googlegemini&logoColor=38bdf8" alt="Gemini 1.5 Flash" />
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-0f172a?style=for-the-badge&logo=opensourceinitiative&logoColor=10b981" alt="MIT License" />
+  </a>
 </p>
 
 <p align="center">
@@ -24,7 +27,8 @@
   <a href="#user-journey--module-workflows">Workflows</a> •
   <a href="#core-modules">Core Modules</a> •
   <a href="#database-schema--security-hardening">Security & Schema</a> •
-  <a href="#quick-start--deployment">Quick Start</a>
+  <a href="#quick-start--deployment">Quick Start</a> •
+  <a href="#security--license">License</a>
 </p>
 
 </div>
@@ -244,6 +248,8 @@ aeropulse-ai/
 │   ├── utils/security.ts       # XSS input sanitizer & 3/hr sliding-window rate limiter
 │   └── App.tsx                 # Root view switcher & stateful orchestration
 ├── supabase/schema.sql         # Full Postgres schema, RLS policies, triggers & pgcrypto
+├── LICENSE                     # MIT License
+├── SECURITY.md                 # Security controls & responsible vulnerability disclosure
 ├── vercel.json                 # Vite SPA rewrite rules for Vercel deployment
 ├── .env.example                # Environment variable template
 └── package.json                # React 18, Lucide React, Supabase JS, Tailwind, Vite 6
@@ -292,3 +298,10 @@ VITE_GEMINI_API_KEY=your-gemini-api-key-here
 ### 3. Deploy on Vercel
 
 `vercel.json` is preconfigured for Vite SPA builds (`npm run build` → `dist/` with SPA fallback rewrites). Connect the repository to Vercel, add your `VITE_*` environment variables if using a managed backend, and deploy.
+
+---
+
+## Security & License
+
+- **Security Policy:** Review defense-in-depth controls, RLS policy details, and private vulnerability reporting instructions in [SECURITY.md](SECURITY.md).
+- **License:** Distributed under the **MIT License** — see [LICENSE](LICENSE) for full terms.
